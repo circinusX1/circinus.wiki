@@ -70,7 +70,9 @@ function watch(dev)
 ```
 
 ## FILE File in out class
-#### constructors
+
+##### constructors
+
 ```cpp
 FILE(<script_instance>,   // when extended in script pass this 
      eTYPE,               // eVOID
@@ -78,16 +80,27 @@ FILE(<script_instance>,   // when extended in script pass this
      name)                // restfull json name
 ```
  
-#### methods
-```
+##### methods
+```cpp
 bool open(0|1|2);              // 0 RONLY, 1 W_ONLY,  2 RD-WR
 void close();
 bool call_back(@function(device));
-string = gets(characters max 512);
-bool puts(string max 512);
-array[] = read(countmax 512)
-int write(array[max 512]);
+string = gets(characters);
+bool puts(string);
+array[] = read(count)
+int write(array[]);
+// keep the buffer under 512 for maxim efficiency
 
 ```
 
+### GPIO class
 
+##### constructors
+```cpp
+
+```
+
+##### methods
+```cpp
+
+```
